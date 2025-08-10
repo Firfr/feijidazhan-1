@@ -1,23 +1,33 @@
 <!DOCTYPE html>
-<html onselectstart="return false">
+<html onselectstart="return false" lang="zh-CN">
     <head>
         <meta charset="UTF-8" />
         <meta name="Anthor" content="阿飞老师" />
-        <title>Title</title>
+        <title>飞机大战</title>
         <style>
             *{ margin:0; padding:0; font-family:"Microsoft yahei",serif;}
             li{ list-style-type: none;}
-            body{
+            /* body{
                 overflow: hidden;
                 user-select: none;
                 -moz-user-select: -moz-none;
                 -ms-user-select: none;
+            } */
+            body,html{
+                overflow: hidden;
+                width: 100%;
+                height: 100%;
+            }
+            body{
+                display: flex;
+                justify-content: center;
+                align-items: center;
             }
             #box{
                 position: relative;
                 width: 512px;
                 height: 768px;
-                margin: 20px auto;
+                /* margin: 20px auto; */
             }
             #map{
                 overflow: hidden;
